@@ -10,6 +10,7 @@ import {
   ArrowLeftRight,
   UserPlus,
   ExternalLink,
+  IdCard
 } from "lucide-react";
 
 // Discord Icon Component (Lucide doesn't have Discord icon)
@@ -140,6 +141,12 @@ const LINKS = [
     href: "https://necchange.necc.di.uminho.pt/",
     image: "/necc-logo.png",
     icon: ArrowLeftRight,
+    highlight: false,
+  },
+  {
+    title: "Cartão de Sócio do NECC",
+    href: "https://socios.necc.pt/",
+    icon: IdCard,
     highlight: false,
   },
   {
