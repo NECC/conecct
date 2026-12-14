@@ -10,7 +10,7 @@ import {
   ArrowLeftRight,
   UserPlus,
   ExternalLink,
-  IdCard
+  IdCard,
 } from "lucide-react";
 
 // Discord Icon Component (Lucide doesn't have Discord icon)
@@ -123,30 +123,17 @@ const LINKS = [
   //   icon: Calendar,
   //   highlight: true,
   // },
+  // {
+  //   title: "Jantar de Curso Natal 💙🎅",
+  //   href: "https://forms.gle/vPmRf9Rvj4yytauKA",
+  //   image: "/jantar-natal26.png",
+  //   highlight: false,
+  // },
   {
-    title: "Jantar de Curso Natal 💙🎅",
-    href: "https://forms.gle/vPmRf9Rvj4yytauKA",
-    image: "/jantar-natal26.png",
-    highlight: false,
-  },
-  {
-    title: "Comunidade Ciências da Computação - UMinho",
+    title: "Comunidade Ciências da Computação",
     href: "https://chat.whatsapp.com/HTGQZNNGbcHK6l6fHrNF1N",
     image: "/calendar-events-icon.jpg",
     icon: WhatsApp,
-    highlight: false,
-  },
-  {
-    title: "NECChange",
-    href: "https://necchange.necc.di.uminho.pt/",
-    image: "/necc-logo.png",
-    icon: ArrowLeftRight,
-    highlight: false,
-  },
-  {
-    title: "Cartão de Sócio do NECC",
-    href: "https://socios.necc.pt/",
-    icon: IdCard,
     highlight: false,
   },
   {
@@ -156,10 +143,29 @@ const LINKS = [
     icon: UserPlus,
     highlight: false,
   },
+  // {
+  //   title: "NECChange",
+  //   href: "https://necchange.necc.di.uminho.pt/",
+  //   image: "/necc-logo.png",
+  //   icon: ArrowLeftRight,
+  //   highlight: false,
+  // },
+  {
+    title: "Calendário NECC",
+    href: "https://calendario.necc.pt/computador",
+    icon: Calendar,
+    highlight: false,
+  },
+  {
+    title: "Sócios NECC",
+    href: "https://socios.necc.pt/",
+    icon: IdCard,
+    highlight: false,
+  },
   {
     title: "Website",
     href: "https://necc.di.uminho.pt/",
-    image: "/necc-logo.png",
+    icon: Globe,
     highlight: false,
   },
   {
